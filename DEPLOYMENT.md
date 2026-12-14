@@ -8,6 +8,10 @@ bucket is required for this version. Credited images are in `frontend/public/`.
 Only published seed records are exported. Updating content and pushing a commit
 rebuilds the site.
 
+Both `amplify.yml` and `customHttp.yml` use the monorepo `applications` wrapper
+with `appRoot: frontend`. A single-app `customHeaders` root causes Amplify to
+reject deployment even after the frontend compiles successfully.
+
 1. In AWS **Amplify Hosting**, create an app from GitHub and authorize access to
    `lpy5618/intro_shanxi`. Select branch `main`.
 2. For monorepo settings, select app root `frontend`. The environment variable

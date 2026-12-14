@@ -8,16 +8,18 @@
 #
 # These values are mirrored by frontend/src/deploy/securityHeaders.ts so integration
 # tests (task 12.3) can assert them without re-parsing YAML.
-customHeaders:
-  - pattern: '**'
-    headers:
-      - key: 'Strict-Transport-Security'
-        value: 'max-age=31536000; includeSubDomains; preload'
-      - key: 'X-Content-Type-Options'
-        value: 'nosniff'
-      - key: 'X-Frame-Options'
-        value: 'SAMEORIGIN'
-      - key: 'Referrer-Policy'
-        value: 'strict-origin-when-cross-origin'
-      - key: 'Permissions-Policy'
-        value: 'geolocation=(), microphone=(), camera=()'
+applications:
+  - appRoot: frontend
+    customHeaders:
+      - pattern: '**'
+        headers:
+          - key: 'Strict-Transport-Security'
+            value: 'max-age=31536000; includeSubDomains; preload'
+          - key: 'X-Content-Type-Options'
+            value: 'nosniff'
+          - key: 'X-Frame-Options'
+            value: 'SAMEORIGIN'
+          - key: 'Referrer-Policy'
+            value: 'strict-origin-when-cross-origin'
+          - key: 'Permissions-Policy'
+            value: 'geolocation=(), microphone=(), camera=()'

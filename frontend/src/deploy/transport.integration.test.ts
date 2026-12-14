@@ -2,6 +2,7 @@ import { describe, it, expect, beforeAll } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parse } from "yaml";
 import {
   HSTS_HEADER_NAME,
   HSTS_HEADER_VALUE,
@@ -50,6 +51,23 @@ let customHttpText: string;
 
 beforeAll(() => {
   customHttpText = readFileSync(join(REPO_ROOT, "customHttp.yml"), "utf8");
+});
+
+describe("Amplify monorepo configuration", () => {
+  it("uses matching application roots for builds and response headers", () => {
+    const build = parse(readFileSync(join(REPO_ROOT, "amplify.yml"), "utf8"));
+    const headers = parse(customHttpText);
+    expect(build.applications).toHaveLength(1);
+    expect(headers.applications).toHaveLength(1);
+    expect(build.applications[0].appRoot).toBe("frontend");
+    expect(headers.applications[0].appRoot).toBe(build.applications[0].appRoot);
+    expect(build.applications[0].frontend.buildPath).toBe("/");
+    expect(build.applications[0].frontend.artifacts.baseDirectory).toBe("frontend/dist");
+    const rules = headers.applications[0].customHeaders;
+    expect(rules[0].pattern).toBe(SECURITY_HEADERS_PATTERN);
+    expect(Object.fromEntries(rules[0].headers.map((header: { key: string; value: string }) => [header.key, header.value]))).toEqual(SECURITY_HEADERS);
+    expect(headers).not.toHaveProperty("customHeaders");
+  });
 });
 
 describe("Transport enforcement: HSTS refuses downgrade to unencrypted (Req 11.3, 11.4)", () => {
