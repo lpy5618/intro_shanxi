@@ -1,0 +1,23 @@
+# AWS Amplify Hosting custom response headers (Req 11.3, 11.4)
+#
+# Applied to every response served by Amplify Hosting. The Strict-Transport-Security
+# (HSTS) header instructs conforming browsers to only ever reach this origin over
+# HTTPS, so a plain-HTTP attempt is upgraded/refused by the browser instead of being
+# downgraded to unencrypted content. Together with Amplify's platform-level
+# HTTP -> HTTPS redirect this enforces "encrypted or refuse" (Req 11.3, 11.4).
+#
+# These values are mirrored by frontend/src/deploy/securityHeaders.ts so integration
+# tests (task 12.3) can assert them without re-parsing YAML.
+customHeaders:
+  - pattern: '**'
+    headers:
+      - key: 'Strict-Transport-Security'
+        value: 'max-age=31536000; includeSubDomains; preload'
+      - key: 'X-Content-Type-Options'
+        value: 'nosniff'
+      - key: 'X-Frame-Options'
+        value: 'SAMEORIGIN'
+      - key: 'Referrer-Policy'
+        value: 'strict-origin-when-cross-origin'
+      - key: 'Permissions-Policy'
+        value: 'geolocation=(), microphone=(), camera=()'

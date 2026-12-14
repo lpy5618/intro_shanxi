@@ -1,0 +1,20 @@
+# AWS SAM CLI configuration for the Shanxi Heritage Content_API (task 12.2).
+#
+# Placeholder defaults only - no secrets. The MongoDB Atlas connection string
+# is NOT stored here; it lives in AWS Secrets Manager and is referenced by the
+# `MongoSecretName` parameter (see infra/template.yaml and DEPLOYMENT.md).
+#
+# Usage (from repo root):
+#   npm run bundle --workspace @shanxi/backend
+#   sam deploy --config-file infra/samconfig.toml --template-file infra/template.yaml
+#
+# On first run prefer `sam deploy --guided` to create/confirm these values.
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "shanxi-heritage-content-api"
+resolve_s3 = true
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+# Override MongoSecretName / MongoDbName / ApiStageName as needed:
+parameter_overrides = "MongoSecretName=\"shanxi-heritage/mongodb-uri\" MongoDbName=\"shanxi_heritage\" ApiStageName=\"prod\""

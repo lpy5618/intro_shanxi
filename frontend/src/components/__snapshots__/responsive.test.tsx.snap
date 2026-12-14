@@ -1,0 +1,5340 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Req 4.1: single-column layout with no horizontal scrolling at ≤600px > matches the max-width:600px query and renders a single top-level list container 1`] = `
+<section
+  class="site-directory"
+  data-testid="site-directory"
+>
+  <div
+    class="site-directory__hero"
+  >
+    <div
+      class="site-directory__hero-backdrop"
+    >
+      <span
+        data-testid="site-directory-hero-photo"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-directory-hero-photo-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/thumb.jpg"
+          data-testid="site-directory-hero-photo-img"
+          decoding="async"
+          loading="eager"
+          src="yungang/thumb.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-directory__hero-copy"
+    >
+      <p
+        class="site-directory__eyebrow"
+      >
+        A hometown guide for colleagues
+      </p>
+      <h2
+        class="site-directory__title"
+      >
+        Shanxi
+      </h2>
+      <p
+        class="site-directory__intro"
+      >
+        My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.
+      </p>
+      <dl
+        class="site-directory__stats"
+      >
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            featured sites
+          </dd>
+        </div>
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            themes
+          </dd>
+        </div>
+        <div>
+          <dt>
+            1
+          </dt>
+          <dd>
+            Wukong connections
+          </dd>
+        </div>
+      </dl>
+    </div>
+    <a
+      class="site-directory__hero-caption"
+      href="/sites/yungang-grottoes"
+    >
+      Yungang Grottoes
+       ↗
+    </a>
+  </div>
+  <section
+    aria-labelledby="shanxi-primer-title"
+    class="shanxi-primer"
+    data-testid="shanxi-primer"
+  >
+    <p
+      class="site-detail__kicker"
+    >
+      A PLACE, NOT A SINGLE CITY
+    </p>
+    <h2
+      id="shanxi-primer-title"
+    >
+      Where in China is Shanxi?
+    </h2>
+    <div
+      class="shanxi-primer__columns"
+    >
+      <div>
+        <h3>
+          An inland province
+        </h3>
+        <p>
+          Shanxi is a province in northern China, inland and southwest of Beijing. A province is a large administrative region, roughly comparable to a state in some countries. Taiyuan is its capital; Datong, Pingyao and Jincheng are other places in this guide, not alternative names for Shanxi.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Not Shaanxi or Xi'an
+        </h3>
+        <p>
+          Shanxi and neighbouring Shaanxi are different provinces. The extra 'a' matters: Xi'an and the Terracotta Army are in Shaanxi, not Shanxi. Our story is about cliff-carved Buddhist temples, early wooden halls, colourful clay sculpture and merchant towns on the other side of that provincial border.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Many histories in one landscape
+        </h3>
+        <p>
+          These places were not all built at once. A fifth-century cave, a ninth-century timber hall and a seventeenth-century sculpture belong to different worlds. Some sites are Buddhist, some Daoist, and others are homes or towns. Old buildings can also be places of worship today, rather than only museum exhibits.
+        </p>
+      </div>
+    </div>
+    <details
+      class="shanxi-primer__terms"
+    >
+      <summary>
+        A few names and dates behind the pictures
+      </summary>
+      <dl>
+        <div>
+          <dt>
+            Dynasty
+          </dt>
+          <dd>
+            A succession of rulers associated with a ruling house. Different states sometimes ruled different parts of China at the same time; the names are not simply a nationwide sequence.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Tang / Ming / Qing
+          </dt>
+          <dd>
+            Tang: 618-907. Ming: 1368-1644. Qing: 1644-1912. These dates use the same calendar year numbering as today. CE means Common Era and uses the same numbering as AD.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Buddhism / Daoism
+          </dt>
+          <dd>
+            Buddhism began in South Asia and spread into China. Daoism developed in China around the Dao, or 'Way', and includes religious practices and sacred figures. They are distinct traditions, not two names for the same religion.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Pagoda / painted clay sculpture
+          </dt>
+          <dd>
+            A pagoda is a tower associated with Buddhist practice. Painted clay sculpture is built by modelling clay, often around an internal support, then adding colour. It is different from carving a statue out of a solid block of stone.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Black Myth: Wukong
+          </dt>
+          <dd>
+            A modern fantasy action game drawing on Chinese stories, including the sixteenth-century novel Journey to the West and its Monkey King. Its artists used real heritage as references. The game is an optional connection here, not required background knowledge or a historical record.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            UNESCO World Heritage
+          </dt>
+          <dd>
+            An international recognition of a place's outstanding importance. It is a heritage designation, not a statement that every building is equally old or that the site is a single attraction.
+          </dd>
+        </div>
+      </dl>
+    </details>
+    <div
+      class="shanxi-primer__sources"
+    >
+      <a
+        href="https://subsites.chinadaily.com.cn/shanxi/overview.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Shanxi provincial overview
+         ↗
+      </a>
+      <a
+        href="https://investinchina.chinadaily.com.cn/s/201810/27/WS5c8768ce498e27e33803a229/invest-in-shaanxi.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Neighbouring Shaanxi
+         ↗
+      </a>
+    </div>
+  </section>
+  <div
+    class="heritage-collection"
+  >
+    <div
+      class="heritage-collection__heading"
+    >
+      <div>
+        <p
+          class="site-detail__kicker"
+        >
+          SHANXI · HERITAGE & LANDSCAPE
+        </p>
+        <h2>
+          Places worth a closer look
+        </h2>
+      </div>
+      <div
+        aria-label="Heritage collection"
+        class="heritage-topics"
+        role="group"
+      >
+        <button
+          aria-pressed="true"
+          type="button"
+        >
+          All sites
+        </button>
+        <button
+          aria-pressed="false"
+          data-testid="wukong-filter"
+          type="button"
+        >
+          Wukong collection
+          <span>
+            1
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="site-directory__controls"
+  >
+    <input
+      aria-label="Search heritage sites"
+      class="site-directory__search"
+      data-testid="site-directory-search"
+      placeholder="Search heritage sites"
+      type="search"
+      value=""
+    />
+    <select
+      aria-label="Filter by category"
+      class="site-directory__category"
+      data-testid="site-directory-category"
+    >
+      <option
+        value=""
+      >
+        All categories
+      </option>
+      <option
+        value="city"
+      >
+        city
+      </option>
+      <option
+        value="grottoes"
+      >
+        grottoes
+      </option>
+      <option
+        value="mountain"
+      >
+        mountain
+      </option>
+    </select>
+  </div>
+  <ul
+    class="site-directory__list"
+    data-testid="site-directory-list"
+  >
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Yungang Grottoes"
+        data-slug="yungang-grottoes"
+        data-testid="site-card"
+        href="/sites/yungang-grottoes"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="yungang/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__wukong"
+          data-testid="site-card-wukong"
+        >
+          Wukong · 
+          Real-world reference
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Yungang Grottoes
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Northern Wei cave art
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Pingyao Ancient City"
+        data-slug="pingyao-ancient-city"
+        data-testid="site-card"
+        href="/sites/pingyao-ancient-city"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        />
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Pingyao Ancient City
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Ming-Qing walled town
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Mount Wutai"
+        data-slug="mount-wutai"
+        data-testid="site-card"
+        href="/sites/mount-wutai"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Mount Wutai"
+              data-media-key="wutai/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="wutai/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Mount Wutai
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Buddhist holy mountain
+        </span>
+      </a>
+    </li>
+  </ul>
+</section>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 320px > detail@320 1`] = `
+<article
+  class="site-detail"
+  data-testid="site-detail"
+>
+  <header
+    class="site-detail__hero"
+  >
+    <div
+      class="site-detail__hero-media"
+    >
+      <span
+        data-testid="site-detail-hero-image"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-detail-hero-image-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/1.jpg"
+          data-testid="site-detail-hero-image-img"
+          decoding="async"
+          loading="eager"
+          src="https://cdn.example.com/media/yungang/1.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-detail__hero-copy"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        At a glance
+      </p>
+      <h1
+        class="site-detail__name"
+        data-testid="site-detail-name"
+      >
+        Yungang Grottoes
+      </h1>
+      <p
+        class="site-detail__summary"
+      >
+        Northern Wei cave art
+      </p>
+      <p
+        class="site-detail__reading"
+      >
+        About 5 minutes to explore
+        <span
+          aria-hidden="true"
+        >
+           · 
+        </span>
+        3
+         
+        images
+      </p>
+      <a
+        class="site-detail__video-link"
+        href="#site-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Watch this place
+      </a>
+      <a
+        class="site-detail__video-link"
+        href="#wukong-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Wukong & reality
+      </a>
+      <dl
+        class="site-detail__facts"
+      >
+        <div>
+          <dt>
+            Location
+          </dt>
+          <dd>
+            Datong
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Coordinates
+          </dt>
+          <dd>
+            40.11
+            , 
+            113.13
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+  <h2
+    class="site-detail__label"
+  >
+    Description
+  </h2>
+  <section
+    aria-label="Description"
+    class="site-detail__description"
+    data-testid="site-detail-description"
+  >
+    Description of the Yungang Grottoes.
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Historical background
+  </h2>
+  <section
+    aria-label="Historical background"
+    class="site-detail__history"
+    data-testid="site-detail-history"
+  >
+    Carved during the Northern Wei.
+  </section>
+  <aside
+    class="wukong-reference"
+    data-testid="wukong-reference"
+  >
+    <div>
+      <p
+        class="site-detail__kicker"
+      >
+        BLACK MYTH: WUKONG
+      </p>
+      <h2>
+        Real-world reference
+      </h2>
+    </div>
+    <div>
+      <p>
+        Black Myth: Wukong is a modern fantasy action game inspired by Chinese stories and art. Its connections below are an extra perspective; you do not need to have played it to appreciate this place.
+      </p>
+      <p>
+        A source of real-world sculptural references. Its Northern Wei art connects cliff, cave and carving beyond any resemblance to a game image.
+      </p>
+      <a
+        href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Reference source ↗
+      </a>
+    </div>
+  </aside>
+  <section
+    class="wukong-video-status"
+    data-testid="wukong-video-status"
+    id="wukong-video"
+  >
+    <h2>
+      The game connection: what is documented
+    </h2>
+    <p>
+      Shanxi's published account names Yungang as a reference location. It does not identify the exact cave and matching game-video passage. No unrelated cave footage or regional montage is used as a substitute.
+    </p>
+    <a
+      class="site-video__source"
+      href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      Read the reference
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-external-link"
+        fill="none"
+        height="15"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="15"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 3h6v6"
+        />
+        <path
+          d="M10 14 21 3"
+        />
+        <path
+          d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+        />
+      </svg>
+    </a>
+  </section>
+  <div
+    class="site-story"
+    data-testid="site-story"
+  >
+    <div
+      class="site-story__intro"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        A closer look
+      </p>
+      <h2>
+        Where cultures meet in stone
+      </h2>
+    </div>
+    <nav
+      aria-label="Story chapters"
+      class="site-story__contents"
+    >
+      <a
+        href="#story-1"
+      >
+        <span>
+          01
+        </span>
+        Begin with the whole cliff
+      </a>
+      <a
+        href="#story-2"
+      >
+        <span>
+          02
+        </span>
+        Look from two distances
+      </a>
+      <a
+        href="#story-3"
+      >
+        <span>
+          03
+        </span>
+        An art shaped by exchange
+      </a>
+      <a
+        href="#story-4"
+      >
+        <span>
+          04
+        </span>
+        Read the traces of time
+      </a>
+    </nav>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-1"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-1"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-story-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          01
+        </span>
+        <h3>
+          Begin with the whole cliff
+        </h3>
+        <p>
+          Start with a wide view rather than a single statue. Openings of different sizes turn the cliff into a sequence of spaces. Carved doorways, columns and roof forms suggest architecture inside the rock. Compare a visitor with a cave entrance to understand the scale: the sculptures were carved from the mountain, not placed inside it afterwards.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-2"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-2"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-story-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          02
+        </span>
+        <h3>
+          Look from two distances
+        </h3>
+        <p>
+          Large Buddhas establish the atmosphere; smaller figures and reliefs give the walls their rhythm. Look first at silhouettes, then at garments, gestures and surrounding decoration. Comparing faces and drapery across photographs is a useful way to notice variety without needing to identify every religious figure.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-3"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          03
+        </span>
+        <h3>
+          An art shaped by exchange
+        </h3>
+        <p>
+          Northern Wei patronage connected these caves with its capital at Pingcheng, modern Datong. Buddhist imagery travelled across Asia and met local skills and architectural traditions. Compare sculptural forms and carved architectural details as evidence of exchange, rather than assigning a single feature to one culture. Yungang is best understood as art developing through encounters.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-4"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          04
+        </span>
+        <h3>
+          Read the traces of time
+        </h3>
+        <p>
+          Weathered edges and missing details are part of the site's history. A photograph can preserve a small feature that a hurried visit might overlook. Finish by returning to the wider cliff view: mountain, cave and sculpture belong to one work. When sharing Yungang, begin with one detail you noticed rather than a list of dimensions.
+        </p>
+      </div>
+    </section>
+    <aside
+      class="site-story__takeaway"
+    >
+      <p>
+        Yungang brings an imperial capital, artistic exchange and skilled carving together in a single cliff.
+      </p>
+    </aside>
+    <div
+      class="site-story__sources"
+    >
+      <span>
+        Further reading
+      </span>
+      <a
+        href="https://whc.unesco.org/en/list/1039/"
+        rel="noreferrer"
+        target="_blank"
+      >
+        UNESCO · Yungang Grottoes
+      </a>
+    </div>
+  </div>
+  <section
+    aria-labelledby="site-video-title"
+    class="site-video"
+    data-testid="site-video"
+    id="site-video"
+  >
+    <div
+      class="site-video__heading"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        IN MOTION
+      </p>
+      <h2
+        id="site-video-title"
+      >
+        Yungang: a cliff transformed into sacred art
+      </h2>
+    </div>
+    <div
+      class="site-video__layout"
+    >
+      <div>
+        <div
+          class="site-video__frame"
+        >
+          <button
+            aria-label="Play: Yungang: a cliff transformed into sacred art"
+            class="site-video__poster"
+            data-testid="site-video-play"
+            title="Load the YouTube player"
+            type="button"
+          >
+            <span
+              data-testid="site-video-poster"
+            >
+              <span
+                aria-label="Loading image"
+                aria-live="polite"
+                class="media-image__placeholder media-image__placeholder--loading"
+                data-testid="site-video-poster-loading"
+                role="status"
+              />
+              <img
+                alt=""
+                data-media-key="yungang/1.jpg"
+                data-testid="site-video-poster-img"
+                decoding="async"
+                loading="lazy"
+                src="https://cdn.example.com/media/yungang/1.jpg"
+                style="visibility: hidden;"
+              />
+            </span>
+            <span
+              class="site-video__play"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-play"
+                fill="currentColor"
+                height="28"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="28"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                />
+              </svg>
+            </span>
+            <span
+              class="site-video__action"
+            >
+              Play video
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="site-video__copy"
+      >
+        <p
+          class="site-video__metadata"
+        >
+          <span>
+            UNESCO / NHK
+          </span>
+        </p>
+        <p
+          class="site-video__language"
+          data-testid="site-video-language"
+        >
+          English-language film
+        </p>
+        <p>
+          An English heritage film from UNESCO and NHK. The cliff and its carved figures provide a visual introduction to a Buddhist sanctuary made from the mountain itself.
+        </p>
+        <a
+          class="site-video__source"
+          data-testid="site-video-source"
+          href="https://whc.unesco.org/en/documents/125676"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Publisher's video page
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+        <a
+          class="site-video__source"
+          href="https://www.youtube.com/watch?v=IeAG_1Z8Czk"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Watch on YouTube
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Location
+  </h2>
+  <section
+    aria-label="Location"
+    class="site-detail__location"
+    data-testid="site-detail-location"
+  >
+    <span
+      class="site-detail__place-name"
+      data-testid="site-detail-place-name"
+    >
+      Datong
+    </span>
+    <span
+      class="site-detail__coordinates"
+      data-lat="40.11"
+      data-lng="113.13"
+      data-testid="site-detail-coordinates"
+    >
+      40.11
+      , 
+      113.13
+    </span>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Gallery
+  </h2>
+  <section
+    aria-label="Gallery"
+    class="site-detail__gallery"
+    data-testid="site-detail-gallery"
+  >
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 1"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-0"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-0"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-0-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/1.jpg"
+              data-testid="site-detail-gallery-image-0-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/1.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-1"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-detail-gallery-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-2"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-detail-gallery-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</article>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 320px > directory@320 1`] = `
+<section
+  class="site-directory"
+  data-testid="site-directory"
+>
+  <div
+    class="site-directory__hero"
+  >
+    <div
+      class="site-directory__hero-backdrop"
+    >
+      <span
+        data-testid="site-directory-hero-photo"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-directory-hero-photo-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/thumb.jpg"
+          data-testid="site-directory-hero-photo-img"
+          decoding="async"
+          loading="eager"
+          src="yungang/thumb.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-directory__hero-copy"
+    >
+      <p
+        class="site-directory__eyebrow"
+      >
+        A hometown guide for colleagues
+      </p>
+      <h2
+        class="site-directory__title"
+      >
+        Shanxi
+      </h2>
+      <p
+        class="site-directory__intro"
+      >
+        My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.
+      </p>
+      <dl
+        class="site-directory__stats"
+      >
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            featured sites
+          </dd>
+        </div>
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            themes
+          </dd>
+        </div>
+        <div>
+          <dt>
+            1
+          </dt>
+          <dd>
+            Wukong connections
+          </dd>
+        </div>
+      </dl>
+    </div>
+    <a
+      class="site-directory__hero-caption"
+      href="/sites/yungang-grottoes"
+    >
+      Yungang Grottoes
+       ↗
+    </a>
+  </div>
+  <section
+    aria-labelledby="shanxi-primer-title"
+    class="shanxi-primer"
+    data-testid="shanxi-primer"
+  >
+    <p
+      class="site-detail__kicker"
+    >
+      A PLACE, NOT A SINGLE CITY
+    </p>
+    <h2
+      id="shanxi-primer-title"
+    >
+      Where in China is Shanxi?
+    </h2>
+    <div
+      class="shanxi-primer__columns"
+    >
+      <div>
+        <h3>
+          An inland province
+        </h3>
+        <p>
+          Shanxi is a province in northern China, inland and southwest of Beijing. A province is a large administrative region, roughly comparable to a state in some countries. Taiyuan is its capital; Datong, Pingyao and Jincheng are other places in this guide, not alternative names for Shanxi.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Not Shaanxi or Xi'an
+        </h3>
+        <p>
+          Shanxi and neighbouring Shaanxi are different provinces. The extra 'a' matters: Xi'an and the Terracotta Army are in Shaanxi, not Shanxi. Our story is about cliff-carved Buddhist temples, early wooden halls, colourful clay sculpture and merchant towns on the other side of that provincial border.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Many histories in one landscape
+        </h3>
+        <p>
+          These places were not all built at once. A fifth-century cave, a ninth-century timber hall and a seventeenth-century sculpture belong to different worlds. Some sites are Buddhist, some Daoist, and others are homes or towns. Old buildings can also be places of worship today, rather than only museum exhibits.
+        </p>
+      </div>
+    </div>
+    <details
+      class="shanxi-primer__terms"
+    >
+      <summary>
+        A few names and dates behind the pictures
+      </summary>
+      <dl>
+        <div>
+          <dt>
+            Dynasty
+          </dt>
+          <dd>
+            A succession of rulers associated with a ruling house. Different states sometimes ruled different parts of China at the same time; the names are not simply a nationwide sequence.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Tang / Ming / Qing
+          </dt>
+          <dd>
+            Tang: 618-907. Ming: 1368-1644. Qing: 1644-1912. These dates use the same calendar year numbering as today. CE means Common Era and uses the same numbering as AD.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Buddhism / Daoism
+          </dt>
+          <dd>
+            Buddhism began in South Asia and spread into China. Daoism developed in China around the Dao, or 'Way', and includes religious practices and sacred figures. They are distinct traditions, not two names for the same religion.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Pagoda / painted clay sculpture
+          </dt>
+          <dd>
+            A pagoda is a tower associated with Buddhist practice. Painted clay sculpture is built by modelling clay, often around an internal support, then adding colour. It is different from carving a statue out of a solid block of stone.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Black Myth: Wukong
+          </dt>
+          <dd>
+            A modern fantasy action game drawing on Chinese stories, including the sixteenth-century novel Journey to the West and its Monkey King. Its artists used real heritage as references. The game is an optional connection here, not required background knowledge or a historical record.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            UNESCO World Heritage
+          </dt>
+          <dd>
+            An international recognition of a place's outstanding importance. It is a heritage designation, not a statement that every building is equally old or that the site is a single attraction.
+          </dd>
+        </div>
+      </dl>
+    </details>
+    <div
+      class="shanxi-primer__sources"
+    >
+      <a
+        href="https://subsites.chinadaily.com.cn/shanxi/overview.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Shanxi provincial overview
+         ↗
+      </a>
+      <a
+        href="https://investinchina.chinadaily.com.cn/s/201810/27/WS5c8768ce498e27e33803a229/invest-in-shaanxi.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Neighbouring Shaanxi
+         ↗
+      </a>
+    </div>
+  </section>
+  <div
+    class="heritage-collection"
+  >
+    <div
+      class="heritage-collection__heading"
+    >
+      <div>
+        <p
+          class="site-detail__kicker"
+        >
+          SHANXI · HERITAGE & LANDSCAPE
+        </p>
+        <h2>
+          Places worth a closer look
+        </h2>
+      </div>
+      <div
+        aria-label="Heritage collection"
+        class="heritage-topics"
+        role="group"
+      >
+        <button
+          aria-pressed="true"
+          type="button"
+        >
+          All sites
+        </button>
+        <button
+          aria-pressed="false"
+          data-testid="wukong-filter"
+          type="button"
+        >
+          Wukong collection
+          <span>
+            1
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="site-directory__controls"
+  >
+    <input
+      aria-label="Search heritage sites"
+      class="site-directory__search"
+      data-testid="site-directory-search"
+      placeholder="Search heritage sites"
+      type="search"
+      value=""
+    />
+    <select
+      aria-label="Filter by category"
+      class="site-directory__category"
+      data-testid="site-directory-category"
+    >
+      <option
+        value=""
+      >
+        All categories
+      </option>
+      <option
+        value="city"
+      >
+        city
+      </option>
+      <option
+        value="grottoes"
+      >
+        grottoes
+      </option>
+      <option
+        value="mountain"
+      >
+        mountain
+      </option>
+    </select>
+  </div>
+  <ul
+    class="site-directory__list"
+    data-testid="site-directory-list"
+  >
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Yungang Grottoes"
+        data-slug="yungang-grottoes"
+        data-testid="site-card"
+        href="/sites/yungang-grottoes"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="yungang/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__wukong"
+          data-testid="site-card-wukong"
+        >
+          Wukong · 
+          Real-world reference
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Yungang Grottoes
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Northern Wei cave art
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Pingyao Ancient City"
+        data-slug="pingyao-ancient-city"
+        data-testid="site-card"
+        href="/sites/pingyao-ancient-city"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        />
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Pingyao Ancient City
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Ming-Qing walled town
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Mount Wutai"
+        data-slug="mount-wutai"
+        data-testid="site-card"
+        href="/sites/mount-wutai"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Mount Wutai"
+              data-media-key="wutai/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="wutai/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Mount Wutai
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Buddhist holy mountain
+        </span>
+      </a>
+    </li>
+  </ul>
+</section>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 600px > detail@600 1`] = `
+<article
+  class="site-detail"
+  data-testid="site-detail"
+>
+  <header
+    class="site-detail__hero"
+  >
+    <div
+      class="site-detail__hero-media"
+    >
+      <span
+        data-testid="site-detail-hero-image"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-detail-hero-image-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/1.jpg"
+          data-testid="site-detail-hero-image-img"
+          decoding="async"
+          loading="eager"
+          src="https://cdn.example.com/media/yungang/1.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-detail__hero-copy"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        At a glance
+      </p>
+      <h1
+        class="site-detail__name"
+        data-testid="site-detail-name"
+      >
+        Yungang Grottoes
+      </h1>
+      <p
+        class="site-detail__summary"
+      >
+        Northern Wei cave art
+      </p>
+      <p
+        class="site-detail__reading"
+      >
+        About 5 minutes to explore
+        <span
+          aria-hidden="true"
+        >
+           · 
+        </span>
+        3
+         
+        images
+      </p>
+      <a
+        class="site-detail__video-link"
+        href="#site-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Watch this place
+      </a>
+      <a
+        class="site-detail__video-link"
+        href="#wukong-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Wukong & reality
+      </a>
+      <dl
+        class="site-detail__facts"
+      >
+        <div>
+          <dt>
+            Location
+          </dt>
+          <dd>
+            Datong
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Coordinates
+          </dt>
+          <dd>
+            40.11
+            , 
+            113.13
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+  <h2
+    class="site-detail__label"
+  >
+    Description
+  </h2>
+  <section
+    aria-label="Description"
+    class="site-detail__description"
+    data-testid="site-detail-description"
+  >
+    Description of the Yungang Grottoes.
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Historical background
+  </h2>
+  <section
+    aria-label="Historical background"
+    class="site-detail__history"
+    data-testid="site-detail-history"
+  >
+    Carved during the Northern Wei.
+  </section>
+  <aside
+    class="wukong-reference"
+    data-testid="wukong-reference"
+  >
+    <div>
+      <p
+        class="site-detail__kicker"
+      >
+        BLACK MYTH: WUKONG
+      </p>
+      <h2>
+        Real-world reference
+      </h2>
+    </div>
+    <div>
+      <p>
+        Black Myth: Wukong is a modern fantasy action game inspired by Chinese stories and art. Its connections below are an extra perspective; you do not need to have played it to appreciate this place.
+      </p>
+      <p>
+        A source of real-world sculptural references. Its Northern Wei art connects cliff, cave and carving beyond any resemblance to a game image.
+      </p>
+      <a
+        href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Reference source ↗
+      </a>
+    </div>
+  </aside>
+  <section
+    class="wukong-video-status"
+    data-testid="wukong-video-status"
+    id="wukong-video"
+  >
+    <h2>
+      The game connection: what is documented
+    </h2>
+    <p>
+      Shanxi's published account names Yungang as a reference location. It does not identify the exact cave and matching game-video passage. No unrelated cave footage or regional montage is used as a substitute.
+    </p>
+    <a
+      class="site-video__source"
+      href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      Read the reference
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-external-link"
+        fill="none"
+        height="15"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="15"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 3h6v6"
+        />
+        <path
+          d="M10 14 21 3"
+        />
+        <path
+          d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+        />
+      </svg>
+    </a>
+  </section>
+  <div
+    class="site-story"
+    data-testid="site-story"
+  >
+    <div
+      class="site-story__intro"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        A closer look
+      </p>
+      <h2>
+        Where cultures meet in stone
+      </h2>
+    </div>
+    <nav
+      aria-label="Story chapters"
+      class="site-story__contents"
+    >
+      <a
+        href="#story-1"
+      >
+        <span>
+          01
+        </span>
+        Begin with the whole cliff
+      </a>
+      <a
+        href="#story-2"
+      >
+        <span>
+          02
+        </span>
+        Look from two distances
+      </a>
+      <a
+        href="#story-3"
+      >
+        <span>
+          03
+        </span>
+        An art shaped by exchange
+      </a>
+      <a
+        href="#story-4"
+      >
+        <span>
+          04
+        </span>
+        Read the traces of time
+      </a>
+    </nav>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-1"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-1"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-story-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          01
+        </span>
+        <h3>
+          Begin with the whole cliff
+        </h3>
+        <p>
+          Start with a wide view rather than a single statue. Openings of different sizes turn the cliff into a sequence of spaces. Carved doorways, columns and roof forms suggest architecture inside the rock. Compare a visitor with a cave entrance to understand the scale: the sculptures were carved from the mountain, not placed inside it afterwards.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-2"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-2"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-story-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          02
+        </span>
+        <h3>
+          Look from two distances
+        </h3>
+        <p>
+          Large Buddhas establish the atmosphere; smaller figures and reliefs give the walls their rhythm. Look first at silhouettes, then at garments, gestures and surrounding decoration. Comparing faces and drapery across photographs is a useful way to notice variety without needing to identify every religious figure.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-3"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          03
+        </span>
+        <h3>
+          An art shaped by exchange
+        </h3>
+        <p>
+          Northern Wei patronage connected these caves with its capital at Pingcheng, modern Datong. Buddhist imagery travelled across Asia and met local skills and architectural traditions. Compare sculptural forms and carved architectural details as evidence of exchange, rather than assigning a single feature to one culture. Yungang is best understood as art developing through encounters.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-4"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          04
+        </span>
+        <h3>
+          Read the traces of time
+        </h3>
+        <p>
+          Weathered edges and missing details are part of the site's history. A photograph can preserve a small feature that a hurried visit might overlook. Finish by returning to the wider cliff view: mountain, cave and sculpture belong to one work. When sharing Yungang, begin with one detail you noticed rather than a list of dimensions.
+        </p>
+      </div>
+    </section>
+    <aside
+      class="site-story__takeaway"
+    >
+      <p>
+        Yungang brings an imperial capital, artistic exchange and skilled carving together in a single cliff.
+      </p>
+    </aside>
+    <div
+      class="site-story__sources"
+    >
+      <span>
+        Further reading
+      </span>
+      <a
+        href="https://whc.unesco.org/en/list/1039/"
+        rel="noreferrer"
+        target="_blank"
+      >
+        UNESCO · Yungang Grottoes
+      </a>
+    </div>
+  </div>
+  <section
+    aria-labelledby="site-video-title"
+    class="site-video"
+    data-testid="site-video"
+    id="site-video"
+  >
+    <div
+      class="site-video__heading"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        IN MOTION
+      </p>
+      <h2
+        id="site-video-title"
+      >
+        Yungang: a cliff transformed into sacred art
+      </h2>
+    </div>
+    <div
+      class="site-video__layout"
+    >
+      <div>
+        <div
+          class="site-video__frame"
+        >
+          <button
+            aria-label="Play: Yungang: a cliff transformed into sacred art"
+            class="site-video__poster"
+            data-testid="site-video-play"
+            title="Load the YouTube player"
+            type="button"
+          >
+            <span
+              data-testid="site-video-poster"
+            >
+              <span
+                aria-label="Loading image"
+                aria-live="polite"
+                class="media-image__placeholder media-image__placeholder--loading"
+                data-testid="site-video-poster-loading"
+                role="status"
+              />
+              <img
+                alt=""
+                data-media-key="yungang/1.jpg"
+                data-testid="site-video-poster-img"
+                decoding="async"
+                loading="lazy"
+                src="https://cdn.example.com/media/yungang/1.jpg"
+                style="visibility: hidden;"
+              />
+            </span>
+            <span
+              class="site-video__play"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-play"
+                fill="currentColor"
+                height="28"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="28"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                />
+              </svg>
+            </span>
+            <span
+              class="site-video__action"
+            >
+              Play video
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="site-video__copy"
+      >
+        <p
+          class="site-video__metadata"
+        >
+          <span>
+            UNESCO / NHK
+          </span>
+        </p>
+        <p
+          class="site-video__language"
+          data-testid="site-video-language"
+        >
+          English-language film
+        </p>
+        <p>
+          An English heritage film from UNESCO and NHK. The cliff and its carved figures provide a visual introduction to a Buddhist sanctuary made from the mountain itself.
+        </p>
+        <a
+          class="site-video__source"
+          data-testid="site-video-source"
+          href="https://whc.unesco.org/en/documents/125676"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Publisher's video page
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+        <a
+          class="site-video__source"
+          href="https://www.youtube.com/watch?v=IeAG_1Z8Czk"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Watch on YouTube
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Location
+  </h2>
+  <section
+    aria-label="Location"
+    class="site-detail__location"
+    data-testid="site-detail-location"
+  >
+    <span
+      class="site-detail__place-name"
+      data-testid="site-detail-place-name"
+    >
+      Datong
+    </span>
+    <span
+      class="site-detail__coordinates"
+      data-lat="40.11"
+      data-lng="113.13"
+      data-testid="site-detail-coordinates"
+    >
+      40.11
+      , 
+      113.13
+    </span>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Gallery
+  </h2>
+  <section
+    aria-label="Gallery"
+    class="site-detail__gallery"
+    data-testid="site-detail-gallery"
+  >
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 1"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-0"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-0"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-0-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/1.jpg"
+              data-testid="site-detail-gallery-image-0-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/1.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-1"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-detail-gallery-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-2"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-detail-gallery-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</article>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 600px > directory@600 1`] = `
+<section
+  class="site-directory"
+  data-testid="site-directory"
+>
+  <div
+    class="site-directory__hero"
+  >
+    <div
+      class="site-directory__hero-backdrop"
+    >
+      <span
+        data-testid="site-directory-hero-photo"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-directory-hero-photo-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/thumb.jpg"
+          data-testid="site-directory-hero-photo-img"
+          decoding="async"
+          loading="eager"
+          src="yungang/thumb.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-directory__hero-copy"
+    >
+      <p
+        class="site-directory__eyebrow"
+      >
+        A hometown guide for colleagues
+      </p>
+      <h2
+        class="site-directory__title"
+      >
+        Shanxi
+      </h2>
+      <p
+        class="site-directory__intro"
+      >
+        My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.
+      </p>
+      <dl
+        class="site-directory__stats"
+      >
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            featured sites
+          </dd>
+        </div>
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            themes
+          </dd>
+        </div>
+        <div>
+          <dt>
+            1
+          </dt>
+          <dd>
+            Wukong connections
+          </dd>
+        </div>
+      </dl>
+    </div>
+    <a
+      class="site-directory__hero-caption"
+      href="/sites/yungang-grottoes"
+    >
+      Yungang Grottoes
+       ↗
+    </a>
+  </div>
+  <section
+    aria-labelledby="shanxi-primer-title"
+    class="shanxi-primer"
+    data-testid="shanxi-primer"
+  >
+    <p
+      class="site-detail__kicker"
+    >
+      A PLACE, NOT A SINGLE CITY
+    </p>
+    <h2
+      id="shanxi-primer-title"
+    >
+      Where in China is Shanxi?
+    </h2>
+    <div
+      class="shanxi-primer__columns"
+    >
+      <div>
+        <h3>
+          An inland province
+        </h3>
+        <p>
+          Shanxi is a province in northern China, inland and southwest of Beijing. A province is a large administrative region, roughly comparable to a state in some countries. Taiyuan is its capital; Datong, Pingyao and Jincheng are other places in this guide, not alternative names for Shanxi.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Not Shaanxi or Xi'an
+        </h3>
+        <p>
+          Shanxi and neighbouring Shaanxi are different provinces. The extra 'a' matters: Xi'an and the Terracotta Army are in Shaanxi, not Shanxi. Our story is about cliff-carved Buddhist temples, early wooden halls, colourful clay sculpture and merchant towns on the other side of that provincial border.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Many histories in one landscape
+        </h3>
+        <p>
+          These places were not all built at once. A fifth-century cave, a ninth-century timber hall and a seventeenth-century sculpture belong to different worlds. Some sites are Buddhist, some Daoist, and others are homes or towns. Old buildings can also be places of worship today, rather than only museum exhibits.
+        </p>
+      </div>
+    </div>
+    <details
+      class="shanxi-primer__terms"
+    >
+      <summary>
+        A few names and dates behind the pictures
+      </summary>
+      <dl>
+        <div>
+          <dt>
+            Dynasty
+          </dt>
+          <dd>
+            A succession of rulers associated with a ruling house. Different states sometimes ruled different parts of China at the same time; the names are not simply a nationwide sequence.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Tang / Ming / Qing
+          </dt>
+          <dd>
+            Tang: 618-907. Ming: 1368-1644. Qing: 1644-1912. These dates use the same calendar year numbering as today. CE means Common Era and uses the same numbering as AD.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Buddhism / Daoism
+          </dt>
+          <dd>
+            Buddhism began in South Asia and spread into China. Daoism developed in China around the Dao, or 'Way', and includes religious practices and sacred figures. They are distinct traditions, not two names for the same religion.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Pagoda / painted clay sculpture
+          </dt>
+          <dd>
+            A pagoda is a tower associated with Buddhist practice. Painted clay sculpture is built by modelling clay, often around an internal support, then adding colour. It is different from carving a statue out of a solid block of stone.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Black Myth: Wukong
+          </dt>
+          <dd>
+            A modern fantasy action game drawing on Chinese stories, including the sixteenth-century novel Journey to the West and its Monkey King. Its artists used real heritage as references. The game is an optional connection here, not required background knowledge or a historical record.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            UNESCO World Heritage
+          </dt>
+          <dd>
+            An international recognition of a place's outstanding importance. It is a heritage designation, not a statement that every building is equally old or that the site is a single attraction.
+          </dd>
+        </div>
+      </dl>
+    </details>
+    <div
+      class="shanxi-primer__sources"
+    >
+      <a
+        href="https://subsites.chinadaily.com.cn/shanxi/overview.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Shanxi provincial overview
+         ↗
+      </a>
+      <a
+        href="https://investinchina.chinadaily.com.cn/s/201810/27/WS5c8768ce498e27e33803a229/invest-in-shaanxi.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Neighbouring Shaanxi
+         ↗
+      </a>
+    </div>
+  </section>
+  <div
+    class="heritage-collection"
+  >
+    <div
+      class="heritage-collection__heading"
+    >
+      <div>
+        <p
+          class="site-detail__kicker"
+        >
+          SHANXI · HERITAGE & LANDSCAPE
+        </p>
+        <h2>
+          Places worth a closer look
+        </h2>
+      </div>
+      <div
+        aria-label="Heritage collection"
+        class="heritage-topics"
+        role="group"
+      >
+        <button
+          aria-pressed="true"
+          type="button"
+        >
+          All sites
+        </button>
+        <button
+          aria-pressed="false"
+          data-testid="wukong-filter"
+          type="button"
+        >
+          Wukong collection
+          <span>
+            1
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="site-directory__controls"
+  >
+    <input
+      aria-label="Search heritage sites"
+      class="site-directory__search"
+      data-testid="site-directory-search"
+      placeholder="Search heritage sites"
+      type="search"
+      value=""
+    />
+    <select
+      aria-label="Filter by category"
+      class="site-directory__category"
+      data-testid="site-directory-category"
+    >
+      <option
+        value=""
+      >
+        All categories
+      </option>
+      <option
+        value="city"
+      >
+        city
+      </option>
+      <option
+        value="grottoes"
+      >
+        grottoes
+      </option>
+      <option
+        value="mountain"
+      >
+        mountain
+      </option>
+    </select>
+  </div>
+  <ul
+    class="site-directory__list"
+    data-testid="site-directory-list"
+  >
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Yungang Grottoes"
+        data-slug="yungang-grottoes"
+        data-testid="site-card"
+        href="/sites/yungang-grottoes"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="yungang/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__wukong"
+          data-testid="site-card-wukong"
+        >
+          Wukong · 
+          Real-world reference
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Yungang Grottoes
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Northern Wei cave art
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Pingyao Ancient City"
+        data-slug="pingyao-ancient-city"
+        data-testid="site-card"
+        href="/sites/pingyao-ancient-city"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        />
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Pingyao Ancient City
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Ming-Qing walled town
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Mount Wutai"
+        data-slug="mount-wutai"
+        data-testid="site-card"
+        href="/sites/mount-wutai"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Mount Wutai"
+              data-media-key="wutai/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="wutai/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Mount Wutai
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Buddhist holy mountain
+        </span>
+      </a>
+    </li>
+  </ul>
+</section>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 1024px > detail@1024 1`] = `
+<article
+  class="site-detail"
+  data-testid="site-detail"
+>
+  <header
+    class="site-detail__hero"
+  >
+    <div
+      class="site-detail__hero-media"
+    >
+      <span
+        data-testid="site-detail-hero-image"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-detail-hero-image-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/1.jpg"
+          data-testid="site-detail-hero-image-img"
+          decoding="async"
+          loading="eager"
+          src="https://cdn.example.com/media/yungang/1.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-detail__hero-copy"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        At a glance
+      </p>
+      <h1
+        class="site-detail__name"
+        data-testid="site-detail-name"
+      >
+        Yungang Grottoes
+      </h1>
+      <p
+        class="site-detail__summary"
+      >
+        Northern Wei cave art
+      </p>
+      <p
+        class="site-detail__reading"
+      >
+        About 5 minutes to explore
+        <span
+          aria-hidden="true"
+        >
+           · 
+        </span>
+        3
+         
+        images
+      </p>
+      <a
+        class="site-detail__video-link"
+        href="#site-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Watch this place
+      </a>
+      <a
+        class="site-detail__video-link"
+        href="#wukong-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Wukong & reality
+      </a>
+      <dl
+        class="site-detail__facts"
+      >
+        <div>
+          <dt>
+            Location
+          </dt>
+          <dd>
+            Datong
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Coordinates
+          </dt>
+          <dd>
+            40.11
+            , 
+            113.13
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+  <h2
+    class="site-detail__label"
+  >
+    Description
+  </h2>
+  <section
+    aria-label="Description"
+    class="site-detail__description"
+    data-testid="site-detail-description"
+  >
+    Description of the Yungang Grottoes.
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Historical background
+  </h2>
+  <section
+    aria-label="Historical background"
+    class="site-detail__history"
+    data-testid="site-detail-history"
+  >
+    Carved during the Northern Wei.
+  </section>
+  <aside
+    class="wukong-reference"
+    data-testid="wukong-reference"
+  >
+    <div>
+      <p
+        class="site-detail__kicker"
+      >
+        BLACK MYTH: WUKONG
+      </p>
+      <h2>
+        Real-world reference
+      </h2>
+    </div>
+    <div>
+      <p>
+        Black Myth: Wukong is a modern fantasy action game inspired by Chinese stories and art. Its connections below are an extra perspective; you do not need to have played it to appreciate this place.
+      </p>
+      <p>
+        A source of real-world sculptural references. Its Northern Wei art connects cliff, cave and carving beyond any resemblance to a game image.
+      </p>
+      <a
+        href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Reference source ↗
+      </a>
+    </div>
+  </aside>
+  <section
+    class="wukong-video-status"
+    data-testid="wukong-video-status"
+    id="wukong-video"
+  >
+    <h2>
+      The game connection: what is documented
+    </h2>
+    <p>
+      Shanxi's published account names Yungang as a reference location. It does not identify the exact cave and matching game-video passage. No unrelated cave footage or regional montage is used as a substitute.
+    </p>
+    <a
+      class="site-video__source"
+      href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      Read the reference
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-external-link"
+        fill="none"
+        height="15"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="15"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 3h6v6"
+        />
+        <path
+          d="M10 14 21 3"
+        />
+        <path
+          d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+        />
+      </svg>
+    </a>
+  </section>
+  <div
+    class="site-story"
+    data-testid="site-story"
+  >
+    <div
+      class="site-story__intro"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        A closer look
+      </p>
+      <h2>
+        Where cultures meet in stone
+      </h2>
+    </div>
+    <nav
+      aria-label="Story chapters"
+      class="site-story__contents"
+    >
+      <a
+        href="#story-1"
+      >
+        <span>
+          01
+        </span>
+        Begin with the whole cliff
+      </a>
+      <a
+        href="#story-2"
+      >
+        <span>
+          02
+        </span>
+        Look from two distances
+      </a>
+      <a
+        href="#story-3"
+      >
+        <span>
+          03
+        </span>
+        An art shaped by exchange
+      </a>
+      <a
+        href="#story-4"
+      >
+        <span>
+          04
+        </span>
+        Read the traces of time
+      </a>
+    </nav>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-1"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-1"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-story-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          01
+        </span>
+        <h3>
+          Begin with the whole cliff
+        </h3>
+        <p>
+          Start with a wide view rather than a single statue. Openings of different sizes turn the cliff into a sequence of spaces. Carved doorways, columns and roof forms suggest architecture inside the rock. Compare a visitor with a cave entrance to understand the scale: the sculptures were carved from the mountain, not placed inside it afterwards.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-2"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-2"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-story-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          02
+        </span>
+        <h3>
+          Look from two distances
+        </h3>
+        <p>
+          Large Buddhas establish the atmosphere; smaller figures and reliefs give the walls their rhythm. Look first at silhouettes, then at garments, gestures and surrounding decoration. Comparing faces and drapery across photographs is a useful way to notice variety without needing to identify every religious figure.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-3"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          03
+        </span>
+        <h3>
+          An art shaped by exchange
+        </h3>
+        <p>
+          Northern Wei patronage connected these caves with its capital at Pingcheng, modern Datong. Buddhist imagery travelled across Asia and met local skills and architectural traditions. Compare sculptural forms and carved architectural details as evidence of exchange, rather than assigning a single feature to one culture. Yungang is best understood as art developing through encounters.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-4"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          04
+        </span>
+        <h3>
+          Read the traces of time
+        </h3>
+        <p>
+          Weathered edges and missing details are part of the site's history. A photograph can preserve a small feature that a hurried visit might overlook. Finish by returning to the wider cliff view: mountain, cave and sculpture belong to one work. When sharing Yungang, begin with one detail you noticed rather than a list of dimensions.
+        </p>
+      </div>
+    </section>
+    <aside
+      class="site-story__takeaway"
+    >
+      <p>
+        Yungang brings an imperial capital, artistic exchange and skilled carving together in a single cliff.
+      </p>
+    </aside>
+    <div
+      class="site-story__sources"
+    >
+      <span>
+        Further reading
+      </span>
+      <a
+        href="https://whc.unesco.org/en/list/1039/"
+        rel="noreferrer"
+        target="_blank"
+      >
+        UNESCO · Yungang Grottoes
+      </a>
+    </div>
+  </div>
+  <section
+    aria-labelledby="site-video-title"
+    class="site-video"
+    data-testid="site-video"
+    id="site-video"
+  >
+    <div
+      class="site-video__heading"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        IN MOTION
+      </p>
+      <h2
+        id="site-video-title"
+      >
+        Yungang: a cliff transformed into sacred art
+      </h2>
+    </div>
+    <div
+      class="site-video__layout"
+    >
+      <div>
+        <div
+          class="site-video__frame"
+        >
+          <button
+            aria-label="Play: Yungang: a cliff transformed into sacred art"
+            class="site-video__poster"
+            data-testid="site-video-play"
+            title="Load the YouTube player"
+            type="button"
+          >
+            <span
+              data-testid="site-video-poster"
+            >
+              <span
+                aria-label="Loading image"
+                aria-live="polite"
+                class="media-image__placeholder media-image__placeholder--loading"
+                data-testid="site-video-poster-loading"
+                role="status"
+              />
+              <img
+                alt=""
+                data-media-key="yungang/1.jpg"
+                data-testid="site-video-poster-img"
+                decoding="async"
+                loading="lazy"
+                src="https://cdn.example.com/media/yungang/1.jpg"
+                style="visibility: hidden;"
+              />
+            </span>
+            <span
+              class="site-video__play"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-play"
+                fill="currentColor"
+                height="28"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="28"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                />
+              </svg>
+            </span>
+            <span
+              class="site-video__action"
+            >
+              Play video
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="site-video__copy"
+      >
+        <p
+          class="site-video__metadata"
+        >
+          <span>
+            UNESCO / NHK
+          </span>
+        </p>
+        <p
+          class="site-video__language"
+          data-testid="site-video-language"
+        >
+          English-language film
+        </p>
+        <p>
+          An English heritage film from UNESCO and NHK. The cliff and its carved figures provide a visual introduction to a Buddhist sanctuary made from the mountain itself.
+        </p>
+        <a
+          class="site-video__source"
+          data-testid="site-video-source"
+          href="https://whc.unesco.org/en/documents/125676"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Publisher's video page
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+        <a
+          class="site-video__source"
+          href="https://www.youtube.com/watch?v=IeAG_1Z8Czk"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Watch on YouTube
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Location
+  </h2>
+  <section
+    aria-label="Location"
+    class="site-detail__location"
+    data-testid="site-detail-location"
+  >
+    <span
+      class="site-detail__place-name"
+      data-testid="site-detail-place-name"
+    >
+      Datong
+    </span>
+    <span
+      class="site-detail__coordinates"
+      data-lat="40.11"
+      data-lng="113.13"
+      data-testid="site-detail-coordinates"
+    >
+      40.11
+      , 
+      113.13
+    </span>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Gallery
+  </h2>
+  <section
+    aria-label="Gallery"
+    class="site-detail__gallery"
+    data-testid="site-detail-gallery"
+  >
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 1"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-0"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-0"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-0-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/1.jpg"
+              data-testid="site-detail-gallery-image-0-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/1.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-1"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-detail-gallery-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-2"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-detail-gallery-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</article>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 1024px > directory@1024 1`] = `
+<section
+  class="site-directory"
+  data-testid="site-directory"
+>
+  <div
+    class="site-directory__hero"
+  >
+    <div
+      class="site-directory__hero-backdrop"
+    >
+      <span
+        data-testid="site-directory-hero-photo"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-directory-hero-photo-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/thumb.jpg"
+          data-testid="site-directory-hero-photo-img"
+          decoding="async"
+          loading="eager"
+          src="yungang/thumb.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-directory__hero-copy"
+    >
+      <p
+        class="site-directory__eyebrow"
+      >
+        A hometown guide for colleagues
+      </p>
+      <h2
+        class="site-directory__title"
+      >
+        Shanxi
+      </h2>
+      <p
+        class="site-directory__intro"
+      >
+        My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.
+      </p>
+      <dl
+        class="site-directory__stats"
+      >
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            featured sites
+          </dd>
+        </div>
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            themes
+          </dd>
+        </div>
+        <div>
+          <dt>
+            1
+          </dt>
+          <dd>
+            Wukong connections
+          </dd>
+        </div>
+      </dl>
+    </div>
+    <a
+      class="site-directory__hero-caption"
+      href="/sites/yungang-grottoes"
+    >
+      Yungang Grottoes
+       ↗
+    </a>
+  </div>
+  <section
+    aria-labelledby="shanxi-primer-title"
+    class="shanxi-primer"
+    data-testid="shanxi-primer"
+  >
+    <p
+      class="site-detail__kicker"
+    >
+      A PLACE, NOT A SINGLE CITY
+    </p>
+    <h2
+      id="shanxi-primer-title"
+    >
+      Where in China is Shanxi?
+    </h2>
+    <div
+      class="shanxi-primer__columns"
+    >
+      <div>
+        <h3>
+          An inland province
+        </h3>
+        <p>
+          Shanxi is a province in northern China, inland and southwest of Beijing. A province is a large administrative region, roughly comparable to a state in some countries. Taiyuan is its capital; Datong, Pingyao and Jincheng are other places in this guide, not alternative names for Shanxi.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Not Shaanxi or Xi'an
+        </h3>
+        <p>
+          Shanxi and neighbouring Shaanxi are different provinces. The extra 'a' matters: Xi'an and the Terracotta Army are in Shaanxi, not Shanxi. Our story is about cliff-carved Buddhist temples, early wooden halls, colourful clay sculpture and merchant towns on the other side of that provincial border.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Many histories in one landscape
+        </h3>
+        <p>
+          These places were not all built at once. A fifth-century cave, a ninth-century timber hall and a seventeenth-century sculpture belong to different worlds. Some sites are Buddhist, some Daoist, and others are homes or towns. Old buildings can also be places of worship today, rather than only museum exhibits.
+        </p>
+      </div>
+    </div>
+    <details
+      class="shanxi-primer__terms"
+    >
+      <summary>
+        A few names and dates behind the pictures
+      </summary>
+      <dl>
+        <div>
+          <dt>
+            Dynasty
+          </dt>
+          <dd>
+            A succession of rulers associated with a ruling house. Different states sometimes ruled different parts of China at the same time; the names are not simply a nationwide sequence.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Tang / Ming / Qing
+          </dt>
+          <dd>
+            Tang: 618-907. Ming: 1368-1644. Qing: 1644-1912. These dates use the same calendar year numbering as today. CE means Common Era and uses the same numbering as AD.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Buddhism / Daoism
+          </dt>
+          <dd>
+            Buddhism began in South Asia and spread into China. Daoism developed in China around the Dao, or 'Way', and includes religious practices and sacred figures. They are distinct traditions, not two names for the same religion.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Pagoda / painted clay sculpture
+          </dt>
+          <dd>
+            A pagoda is a tower associated with Buddhist practice. Painted clay sculpture is built by modelling clay, often around an internal support, then adding colour. It is different from carving a statue out of a solid block of stone.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Black Myth: Wukong
+          </dt>
+          <dd>
+            A modern fantasy action game drawing on Chinese stories, including the sixteenth-century novel Journey to the West and its Monkey King. Its artists used real heritage as references. The game is an optional connection here, not required background knowledge or a historical record.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            UNESCO World Heritage
+          </dt>
+          <dd>
+            An international recognition of a place's outstanding importance. It is a heritage designation, not a statement that every building is equally old or that the site is a single attraction.
+          </dd>
+        </div>
+      </dl>
+    </details>
+    <div
+      class="shanxi-primer__sources"
+    >
+      <a
+        href="https://subsites.chinadaily.com.cn/shanxi/overview.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Shanxi provincial overview
+         ↗
+      </a>
+      <a
+        href="https://investinchina.chinadaily.com.cn/s/201810/27/WS5c8768ce498e27e33803a229/invest-in-shaanxi.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Neighbouring Shaanxi
+         ↗
+      </a>
+    </div>
+  </section>
+  <div
+    class="heritage-collection"
+  >
+    <div
+      class="heritage-collection__heading"
+    >
+      <div>
+        <p
+          class="site-detail__kicker"
+        >
+          SHANXI · HERITAGE & LANDSCAPE
+        </p>
+        <h2>
+          Places worth a closer look
+        </h2>
+      </div>
+      <div
+        aria-label="Heritage collection"
+        class="heritage-topics"
+        role="group"
+      >
+        <button
+          aria-pressed="true"
+          type="button"
+        >
+          All sites
+        </button>
+        <button
+          aria-pressed="false"
+          data-testid="wukong-filter"
+          type="button"
+        >
+          Wukong collection
+          <span>
+            1
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="site-directory__controls"
+  >
+    <input
+      aria-label="Search heritage sites"
+      class="site-directory__search"
+      data-testid="site-directory-search"
+      placeholder="Search heritage sites"
+      type="search"
+      value=""
+    />
+    <select
+      aria-label="Filter by category"
+      class="site-directory__category"
+      data-testid="site-directory-category"
+    >
+      <option
+        value=""
+      >
+        All categories
+      </option>
+      <option
+        value="city"
+      >
+        city
+      </option>
+      <option
+        value="grottoes"
+      >
+        grottoes
+      </option>
+      <option
+        value="mountain"
+      >
+        mountain
+      </option>
+    </select>
+  </div>
+  <ul
+    class="site-directory__list"
+    data-testid="site-directory-list"
+  >
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Yungang Grottoes"
+        data-slug="yungang-grottoes"
+        data-testid="site-card"
+        href="/sites/yungang-grottoes"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="yungang/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__wukong"
+          data-testid="site-card-wukong"
+        >
+          Wukong · 
+          Real-world reference
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Yungang Grottoes
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Northern Wei cave art
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Pingyao Ancient City"
+        data-slug="pingyao-ancient-city"
+        data-testid="site-card"
+        href="/sites/pingyao-ancient-city"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        />
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Pingyao Ancient City
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Ming-Qing walled town
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Mount Wutai"
+        data-slug="mount-wutai"
+        data-testid="site-card"
+        href="/sites/mount-wutai"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Mount Wutai"
+              data-media-key="wutai/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="wutai/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Mount Wutai
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Buddhist holy mountain
+        </span>
+      </a>
+    </li>
+  </ul>
+</section>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 1920px > detail@1920 1`] = `
+<article
+  class="site-detail"
+  data-testid="site-detail"
+>
+  <header
+    class="site-detail__hero"
+  >
+    <div
+      class="site-detail__hero-media"
+    >
+      <span
+        data-testid="site-detail-hero-image"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-detail-hero-image-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/1.jpg"
+          data-testid="site-detail-hero-image-img"
+          decoding="async"
+          loading="eager"
+          src="https://cdn.example.com/media/yungang/1.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-detail__hero-copy"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        At a glance
+      </p>
+      <h1
+        class="site-detail__name"
+        data-testid="site-detail-name"
+      >
+        Yungang Grottoes
+      </h1>
+      <p
+        class="site-detail__summary"
+      >
+        Northern Wei cave art
+      </p>
+      <p
+        class="site-detail__reading"
+      >
+        About 5 minutes to explore
+        <span
+          aria-hidden="true"
+        >
+           · 
+        </span>
+        3
+         
+        images
+      </p>
+      <a
+        class="site-detail__video-link"
+        href="#site-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Watch this place
+      </a>
+      <a
+        class="site-detail__video-link"
+        href="#wukong-video"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-play"
+          fill="none"
+          height="16"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="16"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </svg>
+        Wukong & reality
+      </a>
+      <dl
+        class="site-detail__facts"
+      >
+        <div>
+          <dt>
+            Location
+          </dt>
+          <dd>
+            Datong
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Coordinates
+          </dt>
+          <dd>
+            40.11
+            , 
+            113.13
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+  <h2
+    class="site-detail__label"
+  >
+    Description
+  </h2>
+  <section
+    aria-label="Description"
+    class="site-detail__description"
+    data-testid="site-detail-description"
+  >
+    Description of the Yungang Grottoes.
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Historical background
+  </h2>
+  <section
+    aria-label="Historical background"
+    class="site-detail__history"
+    data-testid="site-detail-history"
+  >
+    Carved during the Northern Wei.
+  </section>
+  <aside
+    class="wukong-reference"
+    data-testid="wukong-reference"
+  >
+    <div>
+      <p
+        class="site-detail__kicker"
+      >
+        BLACK MYTH: WUKONG
+      </p>
+      <h2>
+        Real-world reference
+      </h2>
+    </div>
+    <div>
+      <p>
+        Black Myth: Wukong is a modern fantasy action game inspired by Chinese stories and art. Its connections below are an extra perspective; you do not need to have played it to appreciate this place.
+      </p>
+      <p>
+        A source of real-world sculptural references. Its Northern Wei art connects cliff, cave and carving beyond any resemblance to a game image.
+      </p>
+      <a
+        href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Reference source ↗
+      </a>
+    </div>
+  </aside>
+  <section
+    class="wukong-video-status"
+    data-testid="wukong-video-status"
+    id="wukong-video"
+  >
+    <h2>
+      The game connection: what is documented
+    </h2>
+    <p>
+      Shanxi's published account names Yungang as a reference location. It does not identify the exact cave and matching game-video passage. No unrelated cave footage or regional montage is used as a substitute.
+    </p>
+    <a
+      class="site-video__source"
+      href="https://wjw.shanxi.gov.cn/xwzx/szyw/202408/t20240826_9640297.shtml"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      Read the reference
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-external-link"
+        fill="none"
+        height="15"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="15"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 3h6v6"
+        />
+        <path
+          d="M10 14 21 3"
+        />
+        <path
+          d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+        />
+      </svg>
+    </a>
+  </section>
+  <div
+    class="site-story"
+    data-testid="site-story"
+  >
+    <div
+      class="site-story__intro"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        A closer look
+      </p>
+      <h2>
+        Where cultures meet in stone
+      </h2>
+    </div>
+    <nav
+      aria-label="Story chapters"
+      class="site-story__contents"
+    >
+      <a
+        href="#story-1"
+      >
+        <span>
+          01
+        </span>
+        Begin with the whole cliff
+      </a>
+      <a
+        href="#story-2"
+      >
+        <span>
+          02
+        </span>
+        Look from two distances
+      </a>
+      <a
+        href="#story-3"
+      >
+        <span>
+          03
+        </span>
+        An art shaped by exchange
+      </a>
+      <a
+        href="#story-4"
+      >
+        <span>
+          04
+        </span>
+        Read the traces of time
+      </a>
+    </nav>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-1"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-1"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-story-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          01
+        </span>
+        <h3>
+          Begin with the whole cliff
+        </h3>
+        <p>
+          Start with a wide view rather than a single statue. Openings of different sizes turn the cliff into a sequence of spaces. Carved doorways, columns and roof forms suggest architecture inside the rock. Compare a visitor with a cave entrance to understand the scale: the sculptures were carved from the mountain, not placed inside it afterwards.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter site-story__chapter--illustrated"
+      id="story-2"
+    >
+      <figure
+        class="site-story__figure"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-story-photo-2"
+          type="button"
+        >
+          <span
+            data-testid="site-story-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-story-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-story-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          02
+        </span>
+        <h3>
+          Look from two distances
+        </h3>
+        <p>
+          Large Buddhas establish the atmosphere; smaller figures and reliefs give the walls their rhythm. Look first at silhouettes, then at garments, gestures and surrounding decoration. Comparing faces and drapery across photographs is a useful way to notice variety without needing to identify every religious figure.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-3"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          03
+        </span>
+        <h3>
+          An art shaped by exchange
+        </h3>
+        <p>
+          Northern Wei patronage connected these caves with its capital at Pingcheng, modern Datong. Buddhist imagery travelled across Asia and met local skills and architectural traditions. Compare sculptural forms and carved architectural details as evidence of exchange, rather than assigning a single feature to one culture. Yungang is best understood as art developing through encounters.
+        </p>
+      </div>
+    </section>
+    <section
+      class="site-story__chapter"
+      id="story-4"
+    >
+      <div
+        class="site-story__copy"
+      >
+        <span
+          class="site-story__number"
+        >
+          04
+        </span>
+        <h3>
+          Read the traces of time
+        </h3>
+        <p>
+          Weathered edges and missing details are part of the site's history. A photograph can preserve a small feature that a hurried visit might overlook. Finish by returning to the wider cliff view: mountain, cave and sculpture belong to one work. When sharing Yungang, begin with one detail you noticed rather than a list of dimensions.
+        </p>
+      </div>
+    </section>
+    <aside
+      class="site-story__takeaway"
+    >
+      <p>
+        Yungang brings an imperial capital, artistic exchange and skilled carving together in a single cliff.
+      </p>
+    </aside>
+    <div
+      class="site-story__sources"
+    >
+      <span>
+        Further reading
+      </span>
+      <a
+        href="https://whc.unesco.org/en/list/1039/"
+        rel="noreferrer"
+        target="_blank"
+      >
+        UNESCO · Yungang Grottoes
+      </a>
+    </div>
+  </div>
+  <section
+    aria-labelledby="site-video-title"
+    class="site-video"
+    data-testid="site-video"
+    id="site-video"
+  >
+    <div
+      class="site-video__heading"
+    >
+      <p
+        class="site-detail__kicker"
+      >
+        IN MOTION
+      </p>
+      <h2
+        id="site-video-title"
+      >
+        Yungang: a cliff transformed into sacred art
+      </h2>
+    </div>
+    <div
+      class="site-video__layout"
+    >
+      <div>
+        <div
+          class="site-video__frame"
+        >
+          <button
+            aria-label="Play: Yungang: a cliff transformed into sacred art"
+            class="site-video__poster"
+            data-testid="site-video-play"
+            title="Load the YouTube player"
+            type="button"
+          >
+            <span
+              data-testid="site-video-poster"
+            >
+              <span
+                aria-label="Loading image"
+                aria-live="polite"
+                class="media-image__placeholder media-image__placeholder--loading"
+                data-testid="site-video-poster-loading"
+                role="status"
+              />
+              <img
+                alt=""
+                data-media-key="yungang/1.jpg"
+                data-testid="site-video-poster-img"
+                decoding="async"
+                loading="lazy"
+                src="https://cdn.example.com/media/yungang/1.jpg"
+                style="visibility: hidden;"
+              />
+            </span>
+            <span
+              class="site-video__play"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-play"
+                fill="currentColor"
+                height="28"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="28"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                />
+              </svg>
+            </span>
+            <span
+              class="site-video__action"
+            >
+              Play video
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="site-video__copy"
+      >
+        <p
+          class="site-video__metadata"
+        >
+          <span>
+            UNESCO / NHK
+          </span>
+        </p>
+        <p
+          class="site-video__language"
+          data-testid="site-video-language"
+        >
+          English-language film
+        </p>
+        <p>
+          An English heritage film from UNESCO and NHK. The cliff and its carved figures provide a visual introduction to a Buddhist sanctuary made from the mountain itself.
+        </p>
+        <a
+          class="site-video__source"
+          data-testid="site-video-source"
+          href="https://whc.unesco.org/en/documents/125676"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Publisher's video page
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+        <a
+          class="site-video__source"
+          href="https://www.youtube.com/watch?v=IeAG_1Z8Czk"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Watch on YouTube
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link"
+            fill="none"
+            height="15"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="15"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Location
+  </h2>
+  <section
+    aria-label="Location"
+    class="site-detail__location"
+    data-testid="site-detail-location"
+  >
+    <span
+      class="site-detail__place-name"
+      data-testid="site-detail-place-name"
+    >
+      Datong
+    </span>
+    <span
+      class="site-detail__coordinates"
+      data-lat="40.11"
+      data-lng="113.13"
+      data-testid="site-detail-coordinates"
+    >
+      40.11
+      , 
+      113.13
+    </span>
+  </section>
+  <h2
+    class="site-detail__label"
+  >
+    Gallery
+  </h2>
+  <section
+    aria-label="Gallery"
+    class="site-detail__gallery"
+    data-testid="site-detail-gallery"
+  >
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 1"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-0"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-0"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-0-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/1.jpg"
+              data-testid="site-detail-gallery-image-0-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/1.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 2"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-1"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-1"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-1-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/2.jpg"
+              data-testid="site-detail-gallery-image-1-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/2.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <div>
+      <figure
+        class="site-detail__photo"
+      >
+        <button
+          aria-label="Enlarge Yungang Grottoes photograph 3"
+          class="site-detail__gallery-item"
+          data-testid="site-detail-gallery-item-2"
+          type="button"
+        >
+          <span
+            data-testid="site-detail-gallery-image-2"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-detail-gallery-image-2-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/3.jpg"
+              data-testid="site-detail-gallery-image-2-img"
+              decoding="async"
+              loading="lazy"
+              src="https://cdn.example.com/media/yungang/3.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </button>
+        <figcaption>
+          <span>
+            Yungang Grottoes
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</article>
+`;
+
+exports[`Req 4.2: content renders across viewport widths from 320 to 1920px > renders directory + detail structure at 1920px > directory@1920 1`] = `
+<section
+  class="site-directory"
+  data-testid="site-directory"
+>
+  <div
+    class="site-directory__hero"
+  >
+    <div
+      class="site-directory__hero-backdrop"
+    >
+      <span
+        data-testid="site-directory-hero-photo"
+      >
+        <span
+          aria-label="Loading image"
+          aria-live="polite"
+          class="media-image__placeholder media-image__placeholder--loading"
+          data-testid="site-directory-hero-photo-loading"
+          role="status"
+        />
+        <img
+          alt="Yungang Grottoes"
+          data-media-key="yungang/thumb.jpg"
+          data-testid="site-directory-hero-photo-img"
+          decoding="async"
+          loading="eager"
+          src="yungang/thumb.jpg"
+          style="visibility: hidden;"
+        />
+      </span>
+    </div>
+    <div
+      class="site-directory__hero-copy"
+    >
+      <p
+        class="site-directory__eyebrow"
+      >
+        A hometown guide for colleagues
+      </p>
+      <h2
+        class="site-directory__title"
+      >
+        Shanxi
+      </h2>
+      <p
+        class="site-directory__intro"
+      >
+        My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.
+      </p>
+      <dl
+        class="site-directory__stats"
+      >
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            featured sites
+          </dd>
+        </div>
+        <div>
+          <dt>
+            3
+          </dt>
+          <dd>
+            themes
+          </dd>
+        </div>
+        <div>
+          <dt>
+            1
+          </dt>
+          <dd>
+            Wukong connections
+          </dd>
+        </div>
+      </dl>
+    </div>
+    <a
+      class="site-directory__hero-caption"
+      href="/sites/yungang-grottoes"
+    >
+      Yungang Grottoes
+       ↗
+    </a>
+  </div>
+  <section
+    aria-labelledby="shanxi-primer-title"
+    class="shanxi-primer"
+    data-testid="shanxi-primer"
+  >
+    <p
+      class="site-detail__kicker"
+    >
+      A PLACE, NOT A SINGLE CITY
+    </p>
+    <h2
+      id="shanxi-primer-title"
+    >
+      Where in China is Shanxi?
+    </h2>
+    <div
+      class="shanxi-primer__columns"
+    >
+      <div>
+        <h3>
+          An inland province
+        </h3>
+        <p>
+          Shanxi is a province in northern China, inland and southwest of Beijing. A province is a large administrative region, roughly comparable to a state in some countries. Taiyuan is its capital; Datong, Pingyao and Jincheng are other places in this guide, not alternative names for Shanxi.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Not Shaanxi or Xi'an
+        </h3>
+        <p>
+          Shanxi and neighbouring Shaanxi are different provinces. The extra 'a' matters: Xi'an and the Terracotta Army are in Shaanxi, not Shanxi. Our story is about cliff-carved Buddhist temples, early wooden halls, colourful clay sculpture and merchant towns on the other side of that provincial border.
+        </p>
+      </div>
+      <div>
+        <h3>
+          Many histories in one landscape
+        </h3>
+        <p>
+          These places were not all built at once. A fifth-century cave, a ninth-century timber hall and a seventeenth-century sculpture belong to different worlds. Some sites are Buddhist, some Daoist, and others are homes or towns. Old buildings can also be places of worship today, rather than only museum exhibits.
+        </p>
+      </div>
+    </div>
+    <details
+      class="shanxi-primer__terms"
+    >
+      <summary>
+        A few names and dates behind the pictures
+      </summary>
+      <dl>
+        <div>
+          <dt>
+            Dynasty
+          </dt>
+          <dd>
+            A succession of rulers associated with a ruling house. Different states sometimes ruled different parts of China at the same time; the names are not simply a nationwide sequence.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Tang / Ming / Qing
+          </dt>
+          <dd>
+            Tang: 618-907. Ming: 1368-1644. Qing: 1644-1912. These dates use the same calendar year numbering as today. CE means Common Era and uses the same numbering as AD.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Buddhism / Daoism
+          </dt>
+          <dd>
+            Buddhism began in South Asia and spread into China. Daoism developed in China around the Dao, or 'Way', and includes religious practices and sacred figures. They are distinct traditions, not two names for the same religion.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Pagoda / painted clay sculpture
+          </dt>
+          <dd>
+            A pagoda is a tower associated with Buddhist practice. Painted clay sculpture is built by modelling clay, often around an internal support, then adding colour. It is different from carving a statue out of a solid block of stone.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            Black Myth: Wukong
+          </dt>
+          <dd>
+            A modern fantasy action game drawing on Chinese stories, including the sixteenth-century novel Journey to the West and its Monkey King. Its artists used real heritage as references. The game is an optional connection here, not required background knowledge or a historical record.
+          </dd>
+        </div>
+        <div>
+          <dt>
+            UNESCO World Heritage
+          </dt>
+          <dd>
+            An international recognition of a place's outstanding importance. It is a heritage designation, not a statement that every building is equally old or that the site is a single attraction.
+          </dd>
+        </div>
+      </dl>
+    </details>
+    <div
+      class="shanxi-primer__sources"
+    >
+      <a
+        href="https://subsites.chinadaily.com.cn/shanxi/overview.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Shanxi provincial overview
+         ↗
+      </a>
+      <a
+        href="https://investinchina.chinadaily.com.cn/s/201810/27/WS5c8768ce498e27e33803a229/invest-in-shaanxi.html"
+        rel="noreferrer"
+        target="_blank"
+      >
+        Neighbouring Shaanxi
+         ↗
+      </a>
+    </div>
+  </section>
+  <div
+    class="heritage-collection"
+  >
+    <div
+      class="heritage-collection__heading"
+    >
+      <div>
+        <p
+          class="site-detail__kicker"
+        >
+          SHANXI · HERITAGE & LANDSCAPE
+        </p>
+        <h2>
+          Places worth a closer look
+        </h2>
+      </div>
+      <div
+        aria-label="Heritage collection"
+        class="heritage-topics"
+        role="group"
+      >
+        <button
+          aria-pressed="true"
+          type="button"
+        >
+          All sites
+        </button>
+        <button
+          aria-pressed="false"
+          data-testid="wukong-filter"
+          type="button"
+        >
+          Wukong collection
+          <span>
+            1
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="site-directory__controls"
+  >
+    <input
+      aria-label="Search heritage sites"
+      class="site-directory__search"
+      data-testid="site-directory-search"
+      placeholder="Search heritage sites"
+      type="search"
+      value=""
+    />
+    <select
+      aria-label="Filter by category"
+      class="site-directory__category"
+      data-testid="site-directory-category"
+    >
+      <option
+        value=""
+      >
+        All categories
+      </option>
+      <option
+        value="city"
+      >
+        city
+      </option>
+      <option
+        value="grottoes"
+      >
+        grottoes
+      </option>
+      <option
+        value="mountain"
+      >
+        mountain
+      </option>
+    </select>
+  </div>
+  <ul
+    class="site-directory__list"
+    data-testid="site-directory-list"
+  >
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Yungang Grottoes"
+        data-slug="yungang-grottoes"
+        data-testid="site-card"
+        href="/sites/yungang-grottoes"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Yungang Grottoes"
+              data-media-key="yungang/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="yungang/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__wukong"
+          data-testid="site-card-wukong"
+        >
+          Wukong · 
+          Real-world reference
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Yungang Grottoes
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Northern Wei cave art
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Pingyao Ancient City"
+        data-slug="pingyao-ancient-city"
+        data-testid="site-card"
+        href="/sites/pingyao-ancient-city"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        />
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Pingyao Ancient City
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Ming-Qing walled town
+        </span>
+      </a>
+    </li>
+    <li
+      class="site-directory__item"
+    >
+      <a
+        aria-label="Mount Wutai"
+        data-slug="mount-wutai"
+        data-testid="site-card"
+        href="/sites/mount-wutai"
+      >
+        <span
+          class="site-card__thumbnail"
+          data-testid="site-card-thumbnail"
+        >
+          <span
+            data-testid="site-card-media"
+          >
+            <span
+              aria-label="Loading image"
+              aria-live="polite"
+              class="media-image__placeholder media-image__placeholder--loading"
+              data-testid="site-card-media-loading"
+              role="status"
+            />
+            <img
+              alt="Mount Wutai"
+              data-media-key="wutai/thumb.jpg"
+              data-testid="site-card-media-img"
+              decoding="async"
+              loading="lazy"
+              src="wutai/thumb.jpg"
+              style="visibility: hidden;"
+            />
+          </span>
+        </span>
+        <span
+          class="site-card__name"
+          data-testid="site-card-name"
+        >
+          Mount Wutai
+        </span>
+        <span
+          class="site-card__summary"
+          data-testid="site-card-summary"
+        >
+          Buddhist holy mountain
+        </span>
+      </a>
+    </li>
+  </ul>
+</section>
+`;
+
+exports[`Req 4.4: interactive controls are real, sizeable interactive elements > renders directory search + category as native input/select controls 1`] = `
+<div
+  class="site-directory__controls"
+>
+  <input
+    aria-label="Search heritage sites"
+    class="site-directory__search"
+    data-testid="site-directory-search"
+    placeholder="Search heritage sites"
+    type="search"
+    value=""
+  />
+  <select
+    aria-label="Filter by category"
+    class="site-directory__category"
+    data-testid="site-directory-category"
+  >
+    <option
+      value=""
+    >
+      All categories
+    </option>
+    <option
+      value="city"
+    >
+      city
+    </option>
+    <option
+      value="grottoes"
+    >
+      grottoes
+    </option>
+    <option
+      value="mountain"
+    >
+      mountain
+    </option>
+  </select>
+</div>
+`;
+
+exports[`Req 4.4: interactive controls are real, sizeable interactive elements > renders the site card as a single interactive anchor 1`] = `
+<a
+  aria-label="Yungang Grottoes"
+  data-slug="yungang-grottoes"
+  data-testid="site-card"
+  href="/sites/yungang-grottoes"
+>
+  <span
+    class="site-card__thumbnail"
+    data-testid="site-card-thumbnail"
+  >
+    <span
+      data-testid="site-card-media"
+    >
+      <span
+        aria-label="Loading image"
+        aria-live="polite"
+        class="media-image__placeholder media-image__placeholder--loading"
+        data-testid="site-card-media-loading"
+        role="status"
+      />
+      <img
+        alt="Yungang Grottoes"
+        data-media-key="yungang/thumb.jpg"
+        data-testid="site-card-media-img"
+        decoding="async"
+        loading="lazy"
+        src="https://cdn.example.com/media/yungang/thumb.jpg"
+        style="visibility: hidden;"
+      />
+    </span>
+  </span>
+  <span
+    class="site-card__wukong"
+    data-testid="site-card-wukong"
+  >
+    Wukong · 
+    Real-world reference
+  </span>
+  <span
+    class="site-card__name"
+    data-testid="site-card-name"
+  >
+    Yungang Grottoes
+  </span>
+  <span
+    class="site-card__summary"
+    data-testid="site-card-summary"
+  >
+    Northern Wei cave art
+  </span>
+</a>
+`;

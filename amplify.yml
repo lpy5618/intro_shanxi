@@ -1,0 +1,36 @@
+# AWS Amplify Hosting build specification (Req 11.1)
+#
+# Monorepo (npm workspaces) build. Amplify installs dependencies at the repo root,
+# builds the @shanxi/frontend workspace (tsc --build && vite build), and publishes the
+# Vite output in frontend/dist as the deployed SPA.
+#
+# HTTPS enforcement (Req 11.3, 11.4): Amplify Hosting serves all traffic over HTTPS and
+# redirects HTTP -> HTTPS at the platform level. Additional HSTS + security response
+# headers are declared in customHttp.yml, and the SPA deep-link rewrite is in
+# amplify/redirects.json (see DEPLOYMENT.md).
+version: 1
+applications:
+  - appRoot: frontend
+    frontend:
+      buildPath: /
+      phases:
+        preBuild:
+          commands:
+            - nvm install 22
+            # Reproducible install of all workspaces from the committed lockfile.
+            - npm ci
+        build:
+          commands:
+            # Builds shared (project reference) then the frontend SPA -> frontend/dist.
+            - npm run build --workspace @shanxi/frontend
+      artifacts:
+        # Vite build output for the SPA. This is what Amplify Hosting serves.
+        baseDirectory: frontend/dist
+        files:
+          - '**/*'
+      cache:
+        paths:
+          - node_modules/**/*
+          - frontend/node_modules/**/*
+          - shared/node_modules/**/*
+          - backend/node_modules/**/*

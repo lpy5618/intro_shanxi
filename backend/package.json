@@ -1,0 +1,19 @@
+{
+  "name": "@shanxi/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --build",
+    "bundle": "node scripts/bundle-lambdas.mjs"
+  },
+  "dependencies": {
+    "@shanxi/shared": "*",
+    "mongodb": "^6.12.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

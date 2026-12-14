@@ -1,0 +1,146 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Shanxi Heritage Website - Content_API (Requirements 11.2, 11.5).
+  Two AWS Lambda functions (listSites, getSiteBySlug) behind an API Gateway
+  HTTP API, reading published Heritage_Site content from a free-tier MongoDB
+  Atlas cluster. The Atlas connection string is sourced from AWS Secrets
+  Manager at deploy time and is never stored in this template or the repo.
+
+# ---------------------------------------------------------------------------
+# Parameters
+#
+# Only NON-secret configuration lives here. The MongoDB Atlas credentials are
+# referenced from Secrets Manager by name (below) so nothing sensitive is
+# committed to source control.
+# ---------------------------------------------------------------------------
+Parameters:
+  MongoSecretName:
+    Type: String
+    Default: shanxi-heritage/mongodb-uri
+    Description: >
+      Name (or ARN) of the AWS Secrets Manager secret whose plaintext
+      SecretString is the MongoDB Atlas SRV connection string, e.g.
+      mongodb+srv://<user>:<pass>@<cluster>/?retryWrites=true&w=majority.
+      Create it before deploying (see DEPLOYMENT.md). Never commit the value.
+
+  MongoDbName:
+    Type: String
+    Default: shanxi_heritage
+    Description: >
+      MongoDB database name holding the `sites` collection. Maps to the
+      MONGODB_DB environment variable (mongo.ts default: shanxi_heritage).
+
+  ApiStageName:
+    Type: String
+    Default: prod
+    Description: Stage name for the HTTP API (e.g. prod, staging).
+
+# ---------------------------------------------------------------------------
+# Globals - shared Lambda configuration
+#
+# Runtime, size, and timeout are tuned for the free-tier Atlas connection-reuse
+# model: a single MongoDB client is created outside the handler (mongo.ts) and
+# reused across warm invocations, and the driver is configured to fail fast
+# (5s server selection / connect timeout) so an unreachable cluster surfaces as
+# an HTTP 503 well within the function timeout.
+# ---------------------------------------------------------------------------
+Globals:
+  Function:
+    Runtime: nodejs22.x
+    Architectures:
+      - arm64
+    # The bundled handlers live in backend/dist-lambda (see
+    # `npm run bundle --workspace @shanxi/backend`). Each is a self-contained
+    # CommonJS file with @shanxi/shared and the mongodb driver inlined, plus a
+    # `{ "type": "commonjs" }` marker, so no node_modules is packaged.
+    CodeUri: ../backend/dist-lambda
+    MemorySize: 256
+    # Comfortably longer than the driver's 5s connect/server-selection timeout,
+    # leaving headroom for a cold start + first Atlas connection.
+    Timeout: 15
+    Environment:
+      Variables:
+        MONGODB_DB: !Ref MongoDbName
+        # Resolved by CloudFormation from Secrets Manager at deploy time and
+        # injected as an env var (encrypted at rest by Lambda). The template
+        # stores only the secret NAME, never the credentials. `ssm-secure`
+        # dynamic references are NOT supported in Lambda env vars, so Secrets
+        # Manager is used here.
+        MONGODB_URI: !Sub "{{resolve:secretsmanager:${MongoSecretName}:SecretString}}"
+
+Resources:
+  # -------------------------------------------------------------------------
+  # API Gateway HTTP API (Content_API front door). Read-only and public: the
+  # endpoints expose only published content, so no visitor authentication is
+  # required (design: "Read-only public API"). No write/curation route is
+  # defined here - curation is a separate, authenticated path.
+  # -------------------------------------------------------------------------
+  ContentApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: !Ref ApiStageName
+      Description: Shanxi Heritage read-only Content_API (HTTP API).
+      CorsConfiguration:
+        AllowMethods:
+          - GET
+        AllowOrigins:
+          - "*"
+        AllowHeaders:
+          - "*"
+
+  # -------------------------------------------------------------------------
+  # GET /api/sites  -> listSites Lambda (directory listing, published only)
+  # -------------------------------------------------------------------------
+  ListSitesFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: listSites.handler
+      Description: Content_API GET /api/sites (published directory listing).
+      Events:
+        ListSites:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ContentApi
+            Path: /api/sites
+            Method: GET
+
+  # -------------------------------------------------------------------------
+  # GET /api/sites/{slug}  -> getSiteBySlug Lambda (detail page record)
+  # -------------------------------------------------------------------------
+  GetSiteBySlugFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: getSiteBySlug.handler
+      Description: Content_API GET /api/sites/{slug} (single published site).
+      Events:
+        GetSiteBySlug:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ContentApi
+            Path: /api/sites/{slug}
+            Method: GET
+
+# ---------------------------------------------------------------------------
+# Outputs
+# ---------------------------------------------------------------------------
+Outputs:
+  ApiBaseUrl:
+    Description: Base invoke URL for the Content_API HTTP API.
+    Value: !Sub "https://${ContentApi}.execute-api.${AWS::Region}.amazonaws.com/${ApiStageName}"
+
+  ListSitesUrl:
+    Description: Directory listing endpoint (GET).
+    Value: !Sub "https://${ContentApi}.execute-api.${AWS::Region}.amazonaws.com/${ApiStageName}/api/sites"
+
+  GetSiteBySlugUrlTemplate:
+    Description: Site detail endpoint template (replace {slug}).
+    Value: !Sub "https://${ContentApi}.execute-api.${AWS::Region}.amazonaws.com/${ApiStageName}/api/sites/{slug}"
+
+  ListSitesFunctionArn:
+    Description: ARN of the listSites Lambda function.
+    Value: !GetAtt ListSitesFunction.Arn
+
+  GetSiteBySlugFunctionArn:
+    Description: ARN of the getSiteBySlug Lambda function.
+    Value: !GetAtt GetSiteBySlugFunction.Arn
