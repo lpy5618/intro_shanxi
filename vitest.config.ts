@@ -17,6 +17,7 @@ export default defineConfig({
       "shared/src/**/*.{test,spec}.{ts,tsx}",
       "backend/src/**/*.{test,spec}.{ts,tsx}",
       "frontend/src/**/*.{test,spec}.{ts,tsx}",
+      "frontend/*.{test,spec}.ts",
     ],
   },
 });

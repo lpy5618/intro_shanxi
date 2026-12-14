@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
-import { createContentAssets } from "../../contentAssets.js";
-import { heritageSiteSeed } from "../../../backend/src/seed/heritageSites.js";
+import { createContentAssets } from "./contentAssets.js";
+import { heritageSiteSeed } from "../backend/src/seed/heritageSites.js";
 
 describe("published static content", () => {
   it("exports a directory and complete records with local photographs", () => {
