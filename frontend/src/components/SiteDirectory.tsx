@@ -65,9 +65,9 @@ const UI_STRINGS: Record<Locale, {
   noMatches: string;
 }> = {
   zh: {
-    eyebrow: "给同事的一次山西行前导览",
+    eyebrow: "探索山西",
     title: "山西名胜古迹",
-    intro: "从云冈的石壁到平遥的街巷，从唐代屋檐到满堂彩塑。这是我的家乡，也是真实的山西。",
+    intro: "从云冈的石壁到平遥的街巷，从唐代屋檐到满堂彩塑，探索山西的古迹、艺术与山河。",
     statSites: "处精选",
     statCategories: "类主题",
     statRoute: "晋北到晋南",
@@ -81,9 +81,9 @@ const UI_STRINGS: Record<Locale, {
     noMatches: "未找到匹配的名胜古迹。",
   },
   en: {
-    eyebrow: "A hometown guide for colleagues",
+    eyebrow: "Explore Shanxi",
     title: "Shanxi",
-    intro: "My home province in northern China. Discover temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.",
+    intro: "Discover Shanxi in northern China: temples carved into cliffs, centuries-old wooden halls, vivid sculpture and the streets of merchant towns.",
     statSites: "featured sites",
     statCategories: "themes",
     statRoute: "north to south",

@@ -26,6 +26,16 @@ const items: DirectoryItem[] = [
 ];
 
 describe("SiteDirectory", () => {
+  it("uses public-facing branding in both languages", () => {
+    const { rerender } = render(<SiteDirectory sites={items} locale="en" />);
+    expect(screen.getByText("Explore Shanxi")).toBeInTheDocument();
+    expect(screen.queryByText(/for colleagues/i)).toBeNull();
+    expect(screen.queryByText(/my home province/i)).toBeNull();
+    rerender(<SiteDirectory sites={items} locale="zh" />);
+    expect(screen.getByText("探索山西")).toBeInTheDocument();
+    expect(screen.queryByText(/给同事/)).toBeNull();
+  });
+
   it("renders a card for each published site (controlled)", () => {
     render(<SiteDirectory sites={items} />);
 
